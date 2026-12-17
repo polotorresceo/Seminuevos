@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Seminuevos Angelópolis | Promoción Navideña en Puebla</title>
+<meta data-c="Agenda tu prueba de manejo gratuita con {n}." name="description" content="Seminuevos en Puebla. Agenda tu prueba de manejo gratuita con Marlene Luna.">
+<meta property="og:title" content="Estrena tu seminuevo esta Navidad en Angelópolis">
+<meta data-c="Agenda tu prueba de manejo gratuita con {n}." property="og:description" content="Agenda tu prueba de manejo gratuita con Marlene Luna.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{--azul:#001E50;--vivo:#0040C5;--wa:#25D366;--gris:#F3F4F6;--texto:#001E50;--suave:#4C5A73;--linea:#D5DAE3;color-scheme:light}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:400 16px/1.55 Figtree,system-ui,sans-serif;background:#fff;color:var(--texto);padding-bottom:calc(90px + env(safe-area-inset-bottom))}
+h1,h2,h3{font-weight:300;line-height:1.15}
+h1{font-size:clamp(2.2rem,7vw,3.8rem);max-width:18ch;margin:auto}
+h2{font-size:clamp(1.8rem,5vw,2.4rem);margin-bottom:22px;text-align:center}
+.wrap{max-width:1140px;margin:auto;padding:0 18px}
+section{padding:48px 0;scroll-margin-top:66px}
+nav{position:sticky;top:0;z-index:8;background:#fff;border-bottom:1px solid var(--linea)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;min-height:60px;gap:12px}
+nav a{color:var(--azul);text-decoration:none;font-weight:600}
+.hero{background:var(--azul);color:#fff;text-align:center;padding:52px 0}
+.insignia{display:inline-block;border:1px solid #fff;border-radius:99px;padding:6px 14px;margin-bottom:18px}
+.hero p{font-size:1.15rem;margin:16px auto 26px;max-width:46ch;color:#DCE4F5}
+.btn{display:inline-block;text-align:center;border:1px solid transparent;border-radius:99px;padding:14px 22px;font:600 1rem Figtree,system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.wa{background:var(--wa);color:#05240F}
+.sec{border-color:var(--azul);color:var(--azul)}
+.link{display:inline-block;margin-top:16px;color:#fff}
+.filtros{display:flex;gap:8px;overflow-x:auto;padding-bottom:14px}
+.filtros button{flex:none;background:#fff;color:var(--azul);border:1px solid var(--azul);border-radius:99px;padding:9px 18px;font:600 1rem Figtree,sans-serif;cursor:pointer}
+.filtros button[aria-pressed=true]{background:var(--azul);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:24px}
+.card{border:1px solid var(--linea);border-radius:8px;overflow:hidden;display:flex;flex-direction:column}
+.foto{aspect-ratio:16/10;background:var(--gris);position:relative;display:grid;place-items:center;color:var(--suave)}
+.foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.badge{position:absolute;top:10px;left:10px;z-index:1;background:var(--vivo);color:#fff;font-size:.85rem;padding:4px 10px;border-radius:4px}
+.info{padding:18px;display:flex;flex-direction:column;gap:10px;flex:1;text-align:center}
+.info h3{font-size:1.45rem}
+.info small,.nota,.confianza p{color:var(--suave)}
+.precio{font-size:1.8rem;font-weight:600}
+.beneficio{color:var(--vivo);font-size:.95rem}
+.acciones{display:grid;gap:8px;margin-top:auto}
+.banda{background:var(--gris)}
+form{display:grid;gap:14px;max-width:520px;margin:auto}
+label{display:grid;gap:5px;font-weight:600}
+input,select{width:100%;min-height:50px;padding:10px 12px;font:inherit;background:#fff;color:var(--texto);border:1px solid #8B96AA;border-radius:4px}
+.confianza{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px;text-align:center}
+.confianza span{font-size:2rem}
+.nota{font-size:.85rem;margin-top:24px}
+footer{background:var(--azul);color:#fff;text-align:center;padding:32px 18px}
+.flotante{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:9;box-shadow:0 6px 20px #0004}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #2F7BFF;outline-offset:2px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* Panel de configuración */
+#abrir{margin-left:10px;background:none;border:1px solid var(--linea);border-radius:99px;padding:6px 10px;color:var(--suave);font:inherit;font-size:.85rem;cursor:pointer}
+dialog{width:min(560px,94vw);max-height:90vh;margin:auto;padding:20px;border:0;border-radius:8px;color:var(--texto);background:#fff}
+dialog::backdrop{background:#001E50B0}
+dialog .btn{width:100%;margin-top:12px}
+dialog label{margin-top:10px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tabs button,.fila{background:#fff;color:var(--azul);border:1px solid var(--linea);border-radius:4px;padding:8px 12px;font:inherit;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--azul);color:#fff}
+.fila{display:block;width:100%;text-align:left;margin-top:4px}
+#vista{max-width:100%;margin-top:10px;aspect-ratio:16/10;object-fit:cover}
+#aviso{margin-top:10px;font-weight:600}
+.num{display:none;position:absolute;right:10px;top:10px;z-index:1;background:#fff;padding:2px 8px;border-radius:4px;font-size:.8rem}
+.config .num{display:block}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap"><a href="#">Seminuevos Angelópolis</a><span><a href="#cita">Manéjalo</a> <button type="button" id="abrir">⚙️ Admin</button></span></div></nav>
+<header class="hero">
+  <div class="wrap">
+    <div class="insignia">🎁 Promoción Navideña por Tiempo Limitado</div>
+    <h1>Estrena tu Seminuevo esta Navidad en Angelópolis</h1>
+    <p>Más de 20 vehículos certificados listos para entrega. ¡Agenda tu prueba de manejo gratuita hoy!</p>
+    <a class="btn wa" data-msg="Hola {p}, me interesa la promoción navideña de Seminuevos Angelópolis y quiero agendar mi prueba de manejo gratuita.">Agendar Prueba de Manejo Gratuita</a><br>
+    <a class="link" href="#catalogo">Ver los autos disponibles</a>
+  </div>
+</header>
+
+<main>
+<section id="catalogo" class="wrap">
+  <h2>Autos seminuevos</h2>
+  <div class="filtros" id="filtros"></div>
+  <div class="grid" id="grid"></div>
+  <p class="nota">Precios, disponibilidad y beneficios sujetos a confirmación. Vigencia de la promoción: 1 al 31 de diciembre de 2026. Consulta términos con tu asesora.</p>
+</section>
+
+<section id="cita" class="banda">
+  <div class="wrap">
+    <h2>Aparta tu prueba de manejo</h2>
+    <form id="form">
+      <label>Tu nombre<input id="nombre" required autocomplete="name"></label>
+      <label>Auto que te gusta<select id="auto" required></select></label>
+      <label>Día en que quieres visitarnos<input id="dia" type="date" required></label>
+      <button class="btn wa">Confirmar Cita por WhatsApp</button>
+      <small>Se abrirá WhatsApp con tu mensaje listo. Solo presiona enviar.</small>
+    </form>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2>Por qué elegirnos</h2>
+  <div class="confianza">
+    <div><span>🔧</span><h3>Autos revisados mecánicamente</h3><p>Conoce el estado del auto y pruébalo antes de decidir.</p></div>
+    <div><span>🤝</span><h3>Trato directo y seguro</h3><p data-t="{n} te atiende personalmente, de tu primera duda a la entrega.">Marlene Luna te atiende personalmente, de tu primera duda a la entrega.</p></div>
+    <div><span>💳</span><h3>Enganche flexible</h3><p>Pregunta por los planes de financiamiento. Sujetos a aprobación de crédito.</p></div>
+  </div>
+</section>
+</main>
+<footer><p>Seminuevos Angelópolis, Puebla<br>Ejecutivo: <span data-t="{n}">Marlene Luna</span></p></footer>
+
+<a class="btn wa flotante" data-t="💬 ¿Dudas? Habla con {p}" data-msg="Hola {p}, tengo una duda sobre los autos de Seminuevos Angelópolis.">💬 ¿Dudas? Habla con Marlene</a>
+
+<!-- Acceso de administrador -->
+<dialog id="acceso" aria-label="Acceso de administrador">
+  <label>Contraseña<input id="clave" type="password" autocomplete="current-password"></label>
+  <p id="error" role="alert"></p>
+  <button type="button" class="btn sec" id="entrar">Entrar</button>
+  <button type="button" class="btn sec" id="cancelar">Cancelar</button>
+</dialog>
+
+<!-- Panel del ejecutivo -->
+<dialog id="panel" aria-label="Configuración">
+  <div class="tabs">
+    <button type="button" data-tab="tabA" aria-pressed="true">Datos del ejecutivo</button>
+    <button type="button" data-tab="tabB" aria-pressed="false">Asignar Fotos (ImgBB)</button>
+    <button type="button" id="cerrar">✕ Cerrar</button>
+  </div>
+  <div id="tabA">
+    <label>Nombre del Ejecutivo<input id="cNombre"></label>
+    <label>Número de WhatsApp (con 52)<input id="cWa" inputmode="numeric" maxlength="15"></label>
+    <button type="button" class="btn sec" id="gDatos">Guardar datos</button>
+  </div>
+  <div id="tabB" hidden>
+    <label>ID del auto (1 al 99)<input id="cId" type="number" min="1" max="99"></label>
+    <label>Enlace directo de ImgBB<input id="cFoto" type="url" placeholder="https://i.ibb.co/..."></label>
+    <details id="datos"><summary>Datos del auto (obligatorios si el ID es nuevo)</summary>
+      <label>Nombre<input id="dNombre"></label>
+      <label>Año<input id="dAnio" type="number"></label>
+      <label>Versión<input id="dVersion"></label>
+      <label>Precio (solo números)<input id="dPrecio" type="number"></label>
+      <label>Categoría<select id="dCat"><option>SUV</option><option>Sedán</option><option>Hatchback</option><option>Pickup</option></select></label>
+      <label>Beneficio<input id="dBen"></label>
+    </details>
+    <button type="button" class="btn sec" id="gFoto">Asignar Foto al Auto</button>
+    <img id="vista" alt="Vista previa" hidden>
+    <details><summary id="resumen">Lista de autos</summary><div id="lista"></div></details>
+  </div>
+  <p id="aviso" role="status"></p>
+  <button type="button" class="btn sec" id="bajar">💾 Descargar index.html actualizado</button>
+</dialog>
+
+<script>
+// Copia limpia de la página (antes de dibujar nada), base para la descarga
+const PLANTILLA = document.documentElement.outerHTML;
+
+/* ============ EDITA AQUÍ ============ */
+/*<DATOS>*/
+let EJECUTIVO = "Marlene Luna";
+let WHATSAPP = "522212162590";
+
+/* Un renglón por auto:
+   [ID, URL de la foto, nombre, año, versión, precio, categoría, beneficio]
+   La foto debe ser el enlace DIRECTO (https://i.ibb.co/....jpg).
+   Los autos y precios son EJEMPLOS: cámbialos por tu inventario real.
+   Categorías: SUV, Sedán, Hatchback, Pickup */
+let AUTOS = [
+ [1, "", "Mazda CX-5",         2021, "i Grand Touring", 389900, "SUV",       "Bono navideño"],
+ [2, "", "Honda CR-V",         2020, "Turbo Plus",      419900, "SUV",       "Garantía incluida"],
+ [3, "", "Toyota RAV4",        2021, "XLE",             469900, "SUV",       "Bono navideño"],
+ [4, "", "Nissan Kicks",       2022, "Advance",         319900, "SUV",       "Garantía incluida"],
+ [5, "", "Kia Seltos",         2022, "EX",              359900, "SUV",       "Bono navideño"],
+ [6, "", "VW Taos",            2022, "Comfortline",     399900, "SUV",       "Garantía incluida"],
+ [7, "", "Chevrolet Tracker",  2022, "LT",              329900, "SUV",       "Bono navideño"],
+ [8, "", "Hyundai Creta",      2022, "GLS",             334900, "SUV",       "Garantía incluida"],
+ [9, "", "Nissan Versa",       2022, "Advance",         269900, "Sedán",     "Bono navideño"],
+ [10, "", "VW Jetta",           2021, "Comfortline",     339900, "Sedán",     "Garantía incluida"],
+ [11, "", "Mazda 3 Sedán",      2021, "i Sport",         329900, "Sedán",     "Bono navideño"],
+ [12, "", "Toyota Corolla",     2020, "LE",              299900, "Sedán",     "Garantía incluida"],
+ [13, "", "Honda Civic",        2020, "i-Style",         344900, "Sedán",     "Bono navideño"],
+ [14, "", "Kia Rio Sedán",      2021, "LX",              249900, "Sedán",     "Garantía incluida"],
+ [15, "", "Mazda 2 Hatchback",  2021, "i Touring",       259900, "Hatchback", "Bono navideño"],
+ [16, "", "Suzuki Swift",       2022, "Boosterjet",      289900, "Hatchback", "Garantía incluida"],
+ [17, "", "SEAT Ibiza",         2021, "Style",           254900, "Hatchback", "Bono navideño"],
+ [18, "", "Toyota Hilux",       2021, "Doble Cabina SR", 449900, "Pickup",    "Garantía incluida"],
+ [19, "", "Nissan NP300",       2021, "Doble Cabina",    359900, "Pickup",    "Bono navideño"],
+ [20, "", "Mitsubishi L200",    2022, "GLX",             429900, "Pickup",    "Garantía incluida"]
+];
+/*</DATOS>*/
+const PIXEL_ID = ""; // Opcional: ID de tu Meta Pixel
+/* ========= FIN DE LA EDICIÓN ========= */
+
+const $ = id => document.getElementById(id);
+const primero = () => EJECUTIVO.split(" ")[0];
+const esc = t => String(t).replace(/[&<>"]/g, c => `&#${c.charCodeAt(0)};`);
+// Borrador local: solo se usa si el archivo publicado no ha cambiado
+const CLAVE = "seminuevos-config";
+const BASE = JSON.stringify([EJECUTIVO, WHATSAPP, AUTOS]);
+try {
+  const g = JSON.parse(localStorage.getItem(CLAVE));
+  if (g && g.base === BASE) [EJECUTIVO, WHATSAPP, AUTOS] = g.datos;
+} catch (e) {}
+const link = msg => `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`;
+const dinero = n => "$" + n.toLocaleString("es-MX");
+
+// Catálogo
+function pintar(cat){
+  $("grid").innerHTML = AUTOS.filter(a => cat === "Todos" || a[6] === cat).map(([id,foto,nombre,anio,version,precio,,beneficio]) => `
+  <article class="card">
+    <div class="foto"><span class="badge">🎄 Promoción Navideña</span><span class="num">#${String(id).padStart(2,"0")}</span>Foto próximamente
+      ${foto ? `<img src="${esc(foto)}" alt="${esc(nombre)} ${anio}" loading="lazy" decoding="async" onerror="this.remove()">` : ""}
+    </div>
+    <div class="info">
+      <div><h3>${esc(nombre)} ${anio}</h3><small>${esc(version)}</small></div>
+      <div class="precio">${dinero(precio)}</div>
+      <div class="beneficio">🎁 ${esc(beneficio)}</div>
+      <div class="acciones">
+        <a class="btn wa" href="${link(`Hola ${primero()}, vi el ${nombre} ${anio} en Seminuevos Angelópolis. Me interesa la promoción navideña y quiero agendar mi prueba de manejo gratuita.`)}">¡Me interesa! Manéjalo</a>
+        <a class="btn sec" href="${link(`Hola ${primero()}, quiero cotizar el ${nombre} ${anio} que vi en Seminuevos Angelópolis.`)}">Quiero cotizarlo</a>
+      </div>
+    </div>
+  </article>`).join("");
+}
+
+// Filtros
+["Todos","SUV","Sedán","Hatchback","Pickup"].forEach((cat,i) => {
+  const b = document.createElement("button");
+  b.textContent = cat;
+  b.setAttribute("aria-pressed", i === 0);
+  b.onclick = () => {
+    [...$("filtros").children].forEach(x => x.setAttribute("aria-pressed", x === b));
+    pintar(cat);
+  };
+  $("filtros").appendChild(b);
+});
+
+// Aplica nombre y número a un documento (la página visible o la que se descarga)
+function aplicar(doc){
+  const t = s => s.replaceAll("{n}", EJECUTIVO).replaceAll("{p}", primero());
+  doc.querySelectorAll("[data-t]").forEach(el => el.textContent = t(el.dataset.t));
+  doc.querySelectorAll("[data-c]").forEach(el => el.setAttribute("content", t(el.dataset.c)));
+  doc.querySelectorAll("[data-msg]").forEach(el => el.setAttribute("href", link(t(el.dataset.msg))));
+}
+
+
+// Agendador
+const llenar = () => $("auto").innerHTML = '<option value="">Selecciona un auto</option>' +
+  AUTOS.map(a => `<option>${esc(a[2])} ${a[3]}</option>`).join("") +
+  '<option value="auto por definir">Aún no lo decido</option>';
+const hoy = new Date();
+$("dia").min = new Date(hoy - hoy.getTimezoneOffset()*60000).toISOString().slice(0,10);
+$("form").onsubmit = e => {
+  e.preventDefault();
+  const fecha = new Date($("dia").value + "T12:00").toLocaleDateString("es-MX",{weekday:"long",day:"numeric",month:"long"});
+  medir("Lead");
+  location.href = link(`Hola ${primero()}, soy ${$("nombre").value.trim()}. Quiero agendar mi prueba de manejo gratuita para el ${fecha}. Me interesa: ${$("auto").value}. Vi la promoción navideña de Seminuevos Angelópolis.`);
+};
+
+/* ===== Panel de configuración ===== */
+const aviso = m => $("aviso").textContent = m;
+function refrescar(){
+  aplicar(document);
+  llenar();
+  const activo = $("filtros").querySelector("[aria-pressed=true]");
+  pintar(activo.textContent);
+  $("resumen").textContent = `Lista de autos (${AUTOS.filter(a => !a[1]).length} sin foto)`;
+  $("lista").innerHTML = AUTOS.map(a => `<button type="button" class="fila" data-id="${a[0]}">${a[1] ? "🟢 Con foto" : "🔴 Sin foto"} · #${String(a[0]).padStart(2,"0")} ${esc(a[2])} ${a[3]}</button>`).join("");
+}
+function guardar(msg){
+  refrescar();
+  try { localStorage.setItem(CLAVE, JSON.stringify({base: BASE, datos: [EJECUTIVO, WHATSAPP, AUTOS]})); aviso("✅ " + msg); }
+  catch (e) { aviso("No se pudo guardar en este navegador. Descarga tu archivo antes de cerrar."); }
+}
+function cargar(){
+  const a = AUTOS.find(x => x[0] === +$("cId").value);
+  const [, foto, nombre, anio, version, precio, cat, ben] = a || [0,"","","","","","SUV","Bono navideño"];
+  [["cFoto",foto],["dNombre",nombre],["dAnio",anio],["dVersion",version],["dPrecio",precio],["dCat",cat],["dBen",ben]].forEach(([k,v]) => $(k).value = v);
+  $("datos").open = !a && !!$("cId").value;
+  $("vista").hidden = !foto;
+  if (foto) $("vista").src = foto;
+  aviso(!a && $("cId").value ? "Ese ID no existe. Llena los datos para agregarlo." : "");
+}
+function abrirPanel(){
+  $("cNombre").value = EJECUTIVO;
+  $("cWa").value = WHATSAPP;
+  document.body.classList.add("config");
+  aviso("");
+  $("panel").showModal();
+}
+// Contraseña guardada como huella SHA-256 (no en texto visible)
+const HUELLA = "db1914fdb71c213de01dc89949a5781b6c33de2905fef7c967628a1990f01fa3";
+let autorizado = false;
+$("abrir").onclick = () => {
+  if (autorizado) return abrirPanel();
+  $("clave").value = $("error").textContent = "";
+  $("acceso").showModal();
+};
+async function entrar(){
+  try {
+    const bytes = await crypto.subtle.digest("SHA-256", new TextEncoder().encode($("clave").value));
+    const huella = [...new Uint8Array(bytes)].map(b => b.toString(16).padStart(2,"0")).join("");
+    if (huella !== HUELLA) { $("error").textContent = "Contraseña incorrecta."; return; }
+  } catch (e) { $("error").textContent = "Abre la página con https o en Chrome."; return; }
+  autorizado = true;
+  $("acceso").close();
+  abrirPanel();
+}
+$("entrar").onclick = entrar;
+$("clave").onkeydown = e => { if (e.key === "Enter") entrar(); };
+$("cancelar").onclick = () => $("acceso").close();
+$("cerrar").onclick = () => $("panel").close();
+document.querySelectorAll("[data-tab]").forEach(b => b.onclick = () => {
+  document.querySelectorAll("[data-tab]").forEach(x => {
+    x.setAttribute("aria-pressed", x === b);
+    $(x.dataset.tab).hidden = x !== b;
+  });
+  aviso("");
+});
+$("cWa").oninput = e => e.target.value = e.target.value.replace(/\D/g, "");
+function guardarDatos(){
+  const nombre = $("cNombre").value.trim(), wa = $("cWa").value;
+  if (!nombre || !/^\d{11,15}$/.test(wa)) { aviso("Escribe el nombre y el número completo con 52 (ej. 522212162590)."); return false; }
+  EJECUTIVO = nombre; WHATSAPP = wa;
+  guardar("Datos actualizados en toda la página.");
+  return true;
+}
+$("gDatos").onclick = guardarDatos;
+$("cId").oninput = cargar;
+$("lista").onclick = e => { const f = e.target.closest("[data-id]"); if (f) { $("cId").value = f.dataset.id; cargar(); } };
+$("gFoto").onclick = () => {
+  const id = +$("cId").value, foto = $("cFoto").value.trim();
+  if (!Number.isInteger(id) || id < 1 || id > 99) return aviso("El ID debe ser un número del 1 al 99.");
+  if (foto && !foto.startsWith("https://i.ibb.co/")) return aviso("Usa el enlace directo: debe empezar con https://i.ibb.co/");
+  const nombre = $("dNombre").value.trim(), anio = +$("dAnio").value, precio = +$("dPrecio").value;
+  if (!nombre || !anio || !(precio > 0)) { $("datos").open = true; return aviso("Faltan nombre, año o precio."); }
+  const auto = [id, foto, nombre, anio, $("dVersion").value.trim(), precio, $("dCat").value, $("dBen").value.trim()];
+  const i = AUTOS.findIndex(x => x[0] === id);
+  if (i < 0) AUTOS.push(auto); else AUTOS[i] = auto;
+  AUTOS.sort((x, y) => x[0] - y[0]);
+  cargar();
+  guardar(`Auto #${id} guardado.`);
+};
+$("vista").onerror = () => { $("vista").hidden = true; aviso("La imagen no carga. Revisa el enlace."); };
+
+// Exportar: graba los datos en el código y en el HTML estático (para Facebook)
+$("bajar").onclick = () => {
+  if (!guardarDatos()) return;
+  const js = v => JSON.stringify(v).replace(/</g, "\\u003c");
+  const datos = `/*<DATOS>*/\nlet EJECUTIVO = ${js(EJECUTIVO)};\nlet WHATSAPP = ${js(WHATSAPP)};\n// [ID, foto, nombre, año, versión, precio, categoría, beneficio]\nlet AUTOS = [\n ${AUTOS.map(js).join(",\n ")}\n];\n/*</DATOS>*/`;
+  const doc = new DOMParser().parseFromString(PLANTILLA, "text/html");
+  aplicar(doc);
+  const html = "<!DOCTYPE html>\n" + doc.documentElement.outerHTML.replace(/\/\*<DATOS>\*\/[\s\S]*?\/\*<\/DATOS>\*\//, () => datos);
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([html], {type: "text/html"}));
+  a.download = "index.html";
+  document.body.appendChild(a); a.click(); a.remove();
+  aviso("✅ Archivo descargado. Súbelo a GitHub.");
+};
+refrescar();
+
+// Meta Pixel (solo se activa si pones tu ID)
+function medir(evento){ if(window.fbq) fbq("track", evento); }
+if(PIXEL_ID){
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq("init", PIXEL_ID); medir("PageView");
+  document.addEventListener("click", e => { if(e.target.closest('a[href^="https://wa.me"]')) medir("Contact"); });
+}
+</script>
+</body>
+</html>
